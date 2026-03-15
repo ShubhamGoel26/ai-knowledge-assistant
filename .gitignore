@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Mac
+.DS_Store
+
+# HuggingFace cache
+.cache/
+
+# FAISS index (optional)
+vectorstore/
+
+# Environment variables
+.env

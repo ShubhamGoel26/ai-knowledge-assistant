@@ -1,0 +1,12 @@
+langchain-text-splitters
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+pydantic
+google-genai
+pypdf
